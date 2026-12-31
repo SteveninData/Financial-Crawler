@@ -1,0 +1,807 @@
+{
+  "date": "2026-12-30",
+  "source": "https://histock.tw/stock/three.aspx?s=b",
+  "data_date": "2026-12-30",
+  "fetched_at": "2026-12-31T06:07:24+00:00",
+  "counts": {
+    "buy": 49,
+    "sell": 50
+  },
+  "buy": [
+    {
+      "code": "4938",
+      "name": "和碩",
+      "price": 92.4,
+      "change_pct": -2.22,
+      "volume": 11051,
+      "net": 10001
+    },
+    {
+      "code": "0050",
+      "name": "元大台灣50",
+      "price": 90.9,
+      "change_pct": -0.66,
+      "volume": 50973,
+      "net": 7730
+    },
+    {
+      "code": "2353",
+      "name": "宏碁",
+      "price": 31.15,
+      "change_pct": 1.63,
+      "volume": 40924,
+      "net": 7331
+    },
+    {
+      "code": "009804",
+      "name": "聯邦台精彩50",
+      "price": 18.68,
+      "change_pct": -0.59,
+      "volume": 254,
+      "net": 6000
+    },
+    {
+      "code": "5347",
+      "name": "世界",
+      "price": 118,
+      "change_pct": -2.07,
+      "volume": 12175,
+      "net": 4241
+    },
+    {
+      "code": "2883",
+      "name": "凱基金",
+      "price": 27.85,
+      "change_pct": -4.95,
+      "volume": 57358,
+      "net": 4018
+    },
+    {
+      "code": "2887",
+      "name": "台新新光金",
+      "price": 30.65,
+      "change_pct": -2.7,
+      "volume": 192301,
+      "net": 3857
+    },
+    {
+      "code": "6505",
+      "name": "台塑化",
+      "price": 79.3,
+      "change_pct": -3.41,
+      "volume": 17938,
+      "net": 3704
+    },
+    {
+      "code": "2301",
+      "name": "光寶科",
+      "price": 229.5,
+      "change_pct": 1.55,
+      "volume": 14051,
+      "net": 3703
+    },
+    {
+      "code": "009826",
+      "name": "貝萊德世界股票",
+      "price": 9.86,
+      "change_pct": -0.6,
+      "volume": 5801,
+      "net": 3471
+    },
+    {
+      "code": "6488",
+      "name": "環球晶",
+      "price": 604,
+      "change_pct": 5.78,
+      "volume": 20584,
+      "net": 3346
+    },
+    {
+      "code": "2356",
+      "name": "英業達",
+      "price": 40.65,
+      "change_pct": -0.97,
+      "volume": 8744,
+      "net": 2832
+    },
+    {
+      "code": "3037",
+      "name": "欣興",
+      "price": 627,
+      "change_pct": -0.63,
+      "volume": 30790,
+      "net": 2831
+    },
+    {
+      "code": "1605",
+      "name": "華新",
+      "price": 30.6,
+      "change_pct": 3.38,
+      "volume": 35014,
+      "net": 2562
+    },
+    {
+      "code": "2385",
+      "name": "群光",
+      "price": 101,
+      "change_pct": -1.94,
+      "volume": 3896,
+      "net": 2362
+    },
+    {
+      "code": "2027",
+      "name": "大成鋼",
+      "price": 47,
+      "change_pct": -0.95,
+      "volume": 7088,
+      "net": 2066
+    },
+    {
+      "code": "2451",
+      "name": "創見",
+      "price": 309,
+      "change_pct": 2.66,
+      "volume": 12690,
+      "net": 1659
+    },
+    {
+      "code": "2609",
+      "name": "陽明",
+      "price": 62.7,
+      "change_pct": 0.32,
+      "volume": 11886,
+      "net": 1629
+    },
+    {
+      "code": "1229",
+      "name": "聯華",
+      "price": 43.55,
+      "change_pct": 0.11,
+      "volume": 4223,
+      "net": 1544
+    },
+    {
+      "code": "2376",
+      "name": "技嘉",
+      "price": 255,
+      "change_pct": -1.54,
+      "volume": 5285,
+      "net": 1520
+    },
+    {
+      "code": "5483",
+      "name": "中美晶",
+      "price": 167.5,
+      "change_pct": 3.72,
+      "volume": 18315,
+      "net": 1389
+    },
+    {
+      "code": "3005",
+      "name": "神基",
+      "price": 125,
+      "change_pct": -0.79,
+      "volume": 4423,
+      "net": 1323
+    },
+    {
+      "code": "2603",
+      "name": "長榮",
+      "price": 271,
+      "change_pct": 0.56,
+      "volume": 23364,
+      "net": 1165
+    },
+    {
+      "code": "2357",
+      "name": "華碩",
+      "price": 801,
+      "change_pct": 0.13,
+      "volume": 1701,
+      "net": 1147
+    },
+    {
+      "code": "8299",
+      "name": "群聯",
+      "price": 1845,
+      "change_pct": 2.22,
+      "volume": 7772,
+      "net": 1070
+    },
+    {
+      "code": "8069",
+      "name": "元太",
+      "price": 149.5,
+      "change_pct": 1.7,
+      "volume": 11985,
+      "net": 1031
+    },
+    {
+      "code": "2610",
+      "name": "華航",
+      "price": 22.1,
+      "change_pct": 4.49,
+      "volume": 46536,
+      "net": 1007
+    },
+    {
+      "code": "5904",
+      "name": "寶雅*",
+      "price": 61.3,
+      "change_pct": -0.65,
+      "volume": 1125,
+      "net": 1000
+    },
+    {
+      "code": "6176",
+      "name": "瑞儀",
+      "price": 78.3,
+      "change_pct": -2.61,
+      "volume": 1988,
+      "net": 998
+    },
+    {
+      "code": "2618",
+      "name": "長榮航",
+      "price": 48.8,
+      "change_pct": 2.74,
+      "volume": 55593,
+      "net": 946
+    },
+    {
+      "code": "3596",
+      "name": "智易",
+      "price": 226,
+      "change_pct": 9.98,
+      "volume": 11016,
+      "net": 908
+    },
+    {
+      "code": "6416",
+      "name": "瑞祺電通",
+      "price": 227,
+      "change_pct": 2.95,
+      "volume": 21121,
+      "net": 874
+    },
+    {
+      "code": "9934",
+      "name": "成霖",
+      "price": 9.39,
+      "change_pct": -0.63,
+      "volume": 2904,
+      "net": 700
+    },
+    {
+      "code": "2480",
+      "name": "敦陽科",
+      "price": 255.5,
+      "change_pct": 9.89,
+      "volume": 16313,
+      "net": 663
+    },
+    {
+      "code": "2882",
+      "name": "國泰金",
+      "price": 94.4,
+      "change_pct": -0.32,
+      "volume": 20368,
+      "net": 663
+    },
+    {
+      "code": "3605",
+      "name": "宏致",
+      "price": 96.5,
+      "change_pct": -0.82,
+      "volume": 2755,
+      "net": 634
+    },
+    {
+      "code": "2606",
+      "name": "裕民",
+      "price": 71.4,
+      "change_pct": 0.56,
+      "volume": 2276,
+      "net": 613
+    },
+    {
+      "code": "3680",
+      "name": "家登",
+      "price": 386,
+      "change_pct": -1.66,
+      "volume": 1694,
+      "net": 558
+    },
+    {
+      "code": "00697B",
+      "name": "元大美債7-10",
+      "price": 35.77,
+      "change_pct": -0.06,
+      "volume": 307,
+      "net": 550
+    },
+    {
+      "code": "6669",
+      "name": "緯穎",
+      "price": 1580,
+      "change_pct": -4.24,
+      "volume": 1475,
+      "net": 542
+    },
+    {
+      "code": "2607",
+      "name": "榮運",
+      "price": 57.2,
+      "change_pct": -2.05,
+      "volume": 453,
+      "net": 503
+    },
+    {
+      "code": "4979",
+      "name": "華星光",
+      "price": 305,
+      "change_pct": -3.17,
+      "volume": 16563,
+      "net": 483
+    },
+    {
+      "code": "4147",
+      "name": "中裕",
+      "price": 60.1,
+      "change_pct": 9.87,
+      "volume": 6651,
+      "net": 450
+    },
+    {
+      "code": "00719B",
+      "name": "元大美債1-3",
+      "price": 32.33,
+      "change_pct": 0.15,
+      "volume": 1230,
+      "net": 449
+    },
+    {
+      "code": "3010",
+      "name": "華立",
+      "price": 114,
+      "change_pct": -2.15,
+      "volume": 598,
+      "net": 433
+    },
+    {
+      "code": "2449",
+      "name": "京元電子",
+      "price": 170,
+      "change_pct": 1.19,
+      "volume": 7602,
+      "net": 415
+    },
+    {
+      "code": "2327",
+      "name": "國巨*",
+      "price": 334,
+      "change_pct": -1.33,
+      "volume": 8685,
+      "net": 358
+    },
+    {
+      "code": "2382",
+      "name": "廣達",
+      "price": 283.5,
+      "change_pct": -1.9,
+      "volume": 9037,
+      "net": 345
+    },
+    {
+      "code": "2548",
+      "name": "華固",
+      "price": 105.5,
+      "change_pct": -0.94,
+      "volume": 836,
+      "net": 300
+    }
+  ],
+  "sell": [
+    {
+      "code": "2880",
+      "name": "華南金",
+      "price": 35.45,
+      "change_pct": -1.53,
+      "volume": 29600,
+      "net": -23888
+    },
+    {
+      "code": "2886",
+      "name": "兆豐金",
+      "price": 43.15,
+      "change_pct": 0.0,
+      "volume": 102278,
+      "net": -18482
+    },
+    {
+      "code": "2891",
+      "name": "中信金",
+      "price": 57.9,
+      "change_pct": -0.69,
+      "volume": 62194,
+      "net": -7919
+    },
+    {
+      "code": "8422",
+      "name": "可寧衛*",
+      "price": 22.45,
+      "change_pct": -0.22,
+      "volume": 9205,
+      "net": -6076
+    },
+    {
+      "code": "4904",
+      "name": "遠傳",
+      "price": 103,
+      "change_pct": 0.0,
+      "volume": 11811,
+      "net": -5722
+    },
+    {
+      "code": "2412",
+      "name": "中華電",
+      "price": 174.5,
+      "change_pct": -0.29,
+      "volume": 10518,
+      "net": -4417
+    },
+    {
+      "code": "4915",
+      "name": "致伸",
+      "price": 47.45,
+      "change_pct": 2.71,
+      "volume": 8433,
+      "net": -4116
+    },
+    {
+      "code": "2352",
+      "name": "佳世達",
+      "price": 27.85,
+      "change_pct": 1.46,
+      "volume": 7896,
+      "net": -3905
+    },
+    {
+      "code": "2377",
+      "name": "微星",
+      "price": 126,
+      "change_pct": -0.4,
+      "volume": 7486,
+      "net": -3618
+    },
+    {
+      "code": "1402",
+      "name": "遠東新",
+      "price": 26.3,
+      "change_pct": 0.57,
+      "volume": 12968,
+      "net": -3472
+    },
+    {
+      "code": "2845",
+      "name": "遠東銀",
+      "price": 11.35,
+      "change_pct": -0.44,
+      "volume": 13378,
+      "net": -3246
+    },
+    {
+      "code": "3231",
+      "name": "緯創",
+      "price": 150.5,
+      "change_pct": 0.67,
+      "volume": 14004,
+      "net": -3071
+    },
+    {
+      "code": "1303",
+      "name": "南亞",
+      "price": 181.5,
+      "change_pct": -6.44,
+      "volume": 86951,
+      "net": -2968
+    },
+    {
+      "code": "2474",
+      "name": "可成",
+      "price": 206.5,
+      "change_pct": 0.98,
+      "volume": 4915,
+      "net": -2506
+    },
+    {
+      "code": "3045",
+      "name": "台灣大",
+      "price": 129,
+      "change_pct": 0.0,
+      "volume": 9124,
+      "net": -2461
+    },
+    {
+      "code": "8070",
+      "name": "長華*",
+      "price": 40.35,
+      "change_pct": 1.77,
+      "volume": 4588,
+      "net": -2314
+    },
+    {
+      "code": "6191",
+      "name": "精成科",
+      "price": 74.2,
+      "change_pct": 0.13,
+      "volume": 3984,
+      "net": -2235
+    },
+    {
+      "code": "6278",
+      "name": "台表科",
+      "price": 156,
+      "change_pct": 0.0,
+      "volume": 6196,
+      "net": -2090
+    },
+    {
+      "code": "2633",
+      "name": "台灣高鐵",
+      "price": 24.9,
+      "change_pct": 0.2,
+      "volume": 2265,
+      "net": -2025
+    },
+    {
+      "code": "2892",
+      "name": "第一金",
+      "price": 32.4,
+      "change_pct": 0.15,
+      "volume": 95439,
+      "net": -1982
+    },
+    {
+      "code": "2458",
+      "name": "義隆",
+      "price": 95.5,
+      "change_pct": 0.0,
+      "volume": 3632,
+      "net": -1681
+    },
+    {
+      "code": "6257",
+      "name": "矽格",
+      "price": 133.5,
+      "change_pct": 1.91,
+      "volume": 5257,
+      "net": -1676
+    },
+    {
+      "code": "3260",
+      "name": "威剛",
+      "price": 292.5,
+      "change_pct": -3.15,
+      "volume": 5561,
+      "net": -1664
+    },
+    {
+      "code": "6548",
+      "name": "長科*",
+      "price": 55.3,
+      "change_pct": 0.91,
+      "volume": 4465,
+      "net": -1634
+    },
+    {
+      "code": "1216",
+      "name": "統一",
+      "price": 78.7,
+      "change_pct": 0.9,
+      "volume": 5357,
+      "net": -1539
+    },
+    {
+      "code": "3264",
+      "name": "欣銓",
+      "price": 150,
+      "change_pct": 0.67,
+      "volume": 5609,
+      "net": -1523
+    },
+    {
+      "code": "3023",
+      "name": "信邦",
+      "price": 307.5,
+      "change_pct": 2.33,
+      "volume": 3666,
+      "net": -1485
+    },
+    {
+      "code": "5469",
+      "name": "瀚宇博",
+      "price": 69.8,
+      "change_pct": -0.29,
+      "volume": 2248,
+      "net": -1441
+    },
+    {
+      "code": "3702",
+      "name": "大聯大",
+      "price": 89.1,
+      "change_pct": 0.56,
+      "volume": 15000,
+      "net": -1409
+    },
+    {
+      "code": "8112",
+      "name": "至上",
+      "price": 77.7,
+      "change_pct": -0.89,
+      "volume": 3235,
+      "net": -1187
+    },
+    {
+      "code": "2303",
+      "name": "聯電",
+      "price": 83,
+      "change_pct": -1.19,
+      "volume": 60081,
+      "net": -1060
+    },
+    {
+      "code": "2903",
+      "name": "遠百",
+      "price": 18.65,
+      "change_pct": -1.06,
+      "volume": 3641,
+      "net": -993
+    },
+    {
+      "code": "5434",
+      "name": "崇越",
+      "price": 407.5,
+      "change_pct": -0.97,
+      "volume": 4094,
+      "net": -925
+    },
+    {
+      "code": "4958",
+      "name": "臻鼎-KY",
+      "price": 268.5,
+      "change_pct": -0.37,
+      "volume": 8907,
+      "net": -823
+    },
+    {
+      "code": "3044",
+      "name": "健鼎",
+      "price": 499.5,
+      "change_pct": -0.1,
+      "volume": 2121,
+      "net": -755
+    },
+    {
+      "code": "2317",
+      "name": "鴻海",
+      "price": 224.5,
+      "change_pct": -0.44,
+      "volume": 16674,
+      "net": -718
+    },
+    {
+      "code": "2015",
+      "name": "豐興",
+      "price": 58.9,
+      "change_pct": -2.48,
+      "volume": 1217,
+      "net": -683
+    },
+    {
+      "code": "3036",
+      "name": "文曄",
+      "price": 200.5,
+      "change_pct": -3.14,
+      "volume": 12844,
+      "net": -624
+    },
+    {
+      "code": "3711",
+      "name": "日月光投控",
+      "price": 511,
+      "change_pct": -0.58,
+      "volume": 6435,
+      "net": -522
+    },
+    {
+      "code": "6691",
+      "name": "洋基工程",
+      "price": 564,
+      "change_pct": -0.53,
+      "volume": 1841,
+      "net": -492
+    },
+    {
+      "code": "2379",
+      "name": "瑞昱",
+      "price": 959,
+      "change_pct": 4.58,
+      "volume": 11436,
+      "net": -468
+    },
+    {
+      "code": "6121",
+      "name": "新普",
+      "price": 284.5,
+      "change_pct": -1.22,
+      "volume": 1133,
+      "net": -464
+    },
+    {
+      "code": "8046",
+      "name": "南電",
+      "price": 484.5,
+      "change_pct": -1.32,
+      "volume": 9329,
+      "net": -450
+    },
+    {
+      "code": "6409",
+      "name": "旭隼",
+      "price": 766,
+      "change_pct": 1.19,
+      "volume": 739,
+      "net": -438
+    },
+    {
+      "code": "2395",
+      "name": "研華",
+      "price": 801,
+      "change_pct": -0.5,
+      "volume": 2852,
+      "net": -423
+    },
+    {
+      "code": "8926",
+      "name": "台汽電",
+      "price": 57.3,
+      "change_pct": 1.42,
+      "volume": 3499,
+      "net": -407
+    },
+    {
+      "code": "6715",
+      "name": "嘉基",
+      "price": 173.5,
+      "change_pct": -2.53,
+      "volume": 802,
+      "net": -380
+    },
+    {
+      "code": "2347",
+      "name": "聯強",
+      "price": 73.3,
+      "change_pct": -2.4,
+      "volume": 14708,
+      "net": -335
+    },
+    {
+      "code": "3227",
+      "name": "原相",
+      "price": 207.5,
+      "change_pct": 1.97,
+      "volume": 2177,
+      "net": -333
+    },
+    {
+      "code": "3706",
+      "name": "神達",
+      "price": 71,
+      "change_pct": 1.0,
+      "volume": 9172,
+      "net": -328
+    }
+  ],
+  "xlsx": "output/投信買賣超數據_2026-12-30.xlsx"
+}
